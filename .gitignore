@@ -1,0 +1,9 @@
+# Terraform state — never commit this
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+
+# OS
+.DS_Store
