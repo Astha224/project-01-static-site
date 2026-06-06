@@ -1,4 +1,4 @@
-# Project 01 — Static Website Hosting on AWS
+# Project — Static Website Hosting on AWS
 
 Host a portfolio website on S3, served globally via CloudFront CDN over HTTPS — fully provisioned with Terraform.
 
